@@ -4,7 +4,7 @@ Gem::Specification.new do |spec|
   spec.name = "crawlora-dramabox"
   spec.version = Crawlora::Dramabox::VERSION
   spec.summary = "DramaBox API client for Crawlora (16 endpoints)"
-  spec.description = "Ruby client for Crawlora's hosted DramaBox API. Covers title discovery, categories, search, rankings, recommendations, and public title details across 16 endpoints."
+  spec.description = "Ruby client for Crawlora's hosted DramaBox API. Access title discovery, categories, search, rankings, recommendations, and public title details. Requires a Crawlora API key."
   spec.authors = ["Crawlora"]
   spec.license = "MIT"
   spec.required_ruby_version = ">= 2.6"

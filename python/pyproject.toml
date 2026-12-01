@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "crawlora-dramabox"
 version = "0.1.0"
-description = "Crawlora DramaBox API client with 16 endpoints for title discovery, categories, search, rankings, recommendations, and public title details"
+description = "Python client for Crawlora's hosted DramaBox API. Access title discovery, categories, search, rankings, recommendations, and public title details."
 readme = "README.md"
 keywords = ["crawlora", "api-client", "sdk", "web-scraping", "scraping-api", "dramabox", "dramabox-api", "dramabox-scraper", "dramabox-data", "dramabox-title-discovery", "dramabox-categories", "dramabox-search", "dramabox-rankings", "dramabox-recommendations", "dramabox-public-title-details"]
 requires-python = ">=3.10"

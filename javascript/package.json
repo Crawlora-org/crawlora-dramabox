@@ -1,7 +1,7 @@
 {
   "name": "@crawlora-org/dramabox",
   "version": "0.1.0",
-  "description": "Crawlora DramaBox API client with 16 endpoints for title discovery, categories, search, rankings, recommendations, and public title details",
+  "description": "JavaScript and TypeScript client for Crawlora's hosted DramaBox API. Access title discovery, categories, search, rankings, recommendations, and public title details.",
   "homepage": "https://crawlora.net/?utm_source=npm&utm_medium=referral&utm_campaign=platform-clients&utm_content=dramabox-javascript-homepage",
   "bugs": { "url": "https://github.com/Crawlora-org/crawlora-dramabox/issues" },
   "keywords": ["crawlora", "api-client", "sdk", "web-scraping", "scraping-api", "dramabox", "dramabox-api", "dramabox-scraper", "dramabox-data", "dramabox-title-discovery", "dramabox-categories", "dramabox-search", "dramabox-rankings", "dramabox-recommendations", "dramabox-public-title-details"],

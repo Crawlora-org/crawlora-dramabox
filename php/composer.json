@@ -1,6 +1,6 @@
 {
   "name": "crawlora/dramabox",
-  "description": "Crawlora DramaBox API client with 16 endpoints for title discovery, categories, search, rankings, recommendations, and public title details",
+  "description": "PHP client for Crawlora's hosted DramaBox API. Access title discovery, categories, search, rankings, recommendations, and public title details.",
   "keywords": [
     "crawlora",
     "api-client",
@@ -41,6 +41,6 @@
   "homepage": "https://crawlora.net/?utm_source=packagist&utm_medium=referral&utm_campaign=platform-clients&utm_content=dramabox-php-homepage",
   "support": {
     "source": "https://github.com/Crawlora-org/crawlora-dramabox",
-    "docs": "https://crawlora.net/docs?utm_source=packagist&utm_medium=referral&utm_campaign=platform-clients&utm_content=dramabox-php-api-docs"
+    "docs": "https://github.com/Crawlora-org/crawlora-dramabox/blob/main/php/README.md"
   }
 }
