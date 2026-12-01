@@ -2,6 +2,8 @@
 
 This Ruby gem calls Crawlora's hosted DramaBox API at `https://api.crawlora.net/api/v1`. It exposes 16 endpoints covering title discovery, categories, search, rankings, recommendations, and public title details; it does not call or scrape DramaBox directly. Requests require your Crawlora API key and use your account's service plan.
 
+[Try in Playground](https://crawlora.net/playground?utm_source=rubygems&utm_medium=referral&utm_campaign=platform-clients&utm_content=dramabox-ruby-playground) · [Sign up](https://crawlora.net/signup?utm_source=rubygems&utm_medium=referral&utm_campaign=platform-clients&utm_content=dramabox-ruby-signup) · [Get an API key](https://crawlora.net/app/api-keys?utm_source=rubygems&utm_medium=referral&utm_campaign=platform-clients&utm_content=dramabox-ruby-api-keys) · [Pricing](https://crawlora.net/pricing?utm_source=rubygems&utm_medium=referral&utm_campaign=platform-clients&utm_content=dramabox-ruby-pricing)
+
 ## Install
 
 ```ruby
